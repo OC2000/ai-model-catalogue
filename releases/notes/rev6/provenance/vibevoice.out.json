@@ -1,0 +1,54 @@
+{
+ "required_files_json": [
+  {
+   "slot": "main_model",
+   "repository_url": "https://huggingface.co/ggml-org/VibeVoice-ASR-GGUF",
+   "revision": "e010fe1a89c48d696c11e57816c1da1b8406c305",
+   "filename": "VibeVoice-ASR-Q4_K_M.gguf",
+   "size_bytes": 4683072192,
+   "sha256": "63249da322c675e0c41a70d62097a0f7f346af5f31bdf5cba47f6adf0d89628e",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/VibeVoice-ASR-GGUF/revision/e010fe1a89c48d696c11e57816c1da1b8406c305",
+   "checked_utc": "2026-11-30T03:52:07Z"
+  },
+  {
+   "slot": "mmproj",
+   "repository_url": "https://huggingface.co/ggml-org/VibeVoice-ASR-GGUF",
+   "revision": "e010fe1a89c48d696c11e57816c1da1b8406c305",
+   "filename": "mmproj-VibeVoice-ASR-Q8_0.gguf",
+   "size_bytes": 840093952,
+   "sha256": "407164bebeda21fb6fc574ffcde3802dd58699819a47337b1ec6428f356861d6",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/VibeVoice-ASR-GGUF/revision/e010fe1a89c48d696c11e57816c1da1b8406c305",
+   "checked_utc": "2026-11-30T03:52:08Z"
+  }
+ ],
+ "_evidence": [
+  {
+   "filename": "VibeVoice-ASR-Q4_K_M.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "mit",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/4683072192"
+   }
+  },
+  {
+   "filename": "mmproj-VibeVoice-ASR-Q8_0.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "mit",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/840093952"
+   }
+  }
+ ]
+}

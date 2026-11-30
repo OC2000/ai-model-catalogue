@@ -1,0 +1,11 @@
+{
+ "file": "releases/ai-model-catalogue-v6-20261130-rev6.csv",
+ "bytes": 140243,
+ "partA_mirrorOfAppParser": "pass",
+ "partA_error": null,
+ "rows": 41,
+ "note": "Not the app validator. App validation pending until CsvModelCatalogue.Parse is run on this file.",
+ "partB_publisherChecks": "pass",
+ "partB_errors": [],
+ "partB_warnings": []
+}
