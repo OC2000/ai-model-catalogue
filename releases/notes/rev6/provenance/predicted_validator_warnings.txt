@@ -1,0 +1,7 @@
+releases/ai-model-catalogue-v6-20261127-rev5.csv {'CAPACITY_UNKNOWN': 8, 'INCOMPLETE_PACKAGE': 5, 'RESEARCH_ONLY': 36, 'SOURCE_GAPS': 6} total 55
+releases/ai-model-catalogue-v6-20261130-rev6.csv {'CAPACITY_UNKNOWN': 13, 'INCOMPLETE_PACKAGE': 5, 'RESEARCH_ONLY': 41, 'SOURCE_GAPS': 9} total 68
+  new row qwen3.5-4b_q4_k_m_light_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN']
+  new row deepseek-v4-pro-qwen3.5-9b-uncensored-heretic_q4_k_m_light_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN']
+  new row inkling-2-mini-uncensored_ad_q4_k_heavy_text_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row vibevoice-asr_q4_k_m_transcription_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row higgs-audio-v3-stt_q4_k_m_transcription_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']

@@ -1,0 +1,54 @@
+{
+ "required_files_json": [
+  {
+   "slot": "main_model",
+   "repository_url": "https://huggingface.co/ggml-org/higgs-audio-v3-stt-GGUF",
+   "revision": "8af2ec73e509cfe31a3cdd89f14a1ff417507ab6",
+   "filename": "higgs-audio-v3-stt-Q4_K_M.gguf",
+   "size_bytes": 1282435456,
+   "sha256": "aadef209a5ad173c41ae85013ea08ab86b6a59dca4fc2e97205cc13b990a4a17",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/higgs-audio-v3-stt-GGUF/revision/8af2ec73e509cfe31a3cdd89f14a1ff417507ab6",
+   "checked_utc": "2026-11-30T03:52:09Z"
+  },
+  {
+   "slot": "mmproj",
+   "repository_url": "https://huggingface.co/ggml-org/higgs-audio-v3-stt-GGUF",
+   "revision": "8af2ec73e509cfe31a3cdd89f14a1ff417507ab6",
+   "filename": "mmproj-higgs-audio-v3-stt-Q8_0.gguf",
+   "size_bytes": 696246528,
+   "sha256": "3eace2f6d1ba300753c8338f7ea0987f6bcdfe21df78cf78daff24718e722d38",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/higgs-audio-v3-stt-GGUF/revision/8af2ec73e509cfe31a3cdd89f14a1ff417507ab6",
+   "checked_utc": "2026-11-30T03:52:10Z"
+  }
+ ],
+ "_evidence": [
+  {
+   "filename": "higgs-audio-v3-stt-Q4_K_M.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/1282435456"
+   }
+  },
+  {
+   "filename": "mmproj-higgs-audio-v3-stt-Q8_0.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/696246528"
+   }
+  }
+ ]
+}

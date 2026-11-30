@@ -1,0 +1,30 @@
+{
+ "required_files_json": [
+  {
+   "slot": "main_model",
+   "repository_url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "revision": "08c8d66f208fc48bb0d801cd5374e38fc691cfd3",
+   "filename": "Inkling-2-Mini-Uncensored-AD-Q4_K.gguf",
+   "size_bytes": 16525559776,
+   "sha256": "36e99f1f56ca33cb356f19d7e3822938f65af1cde978ad13170238928d4c955f",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/AtomicChat/Inkling-2-Mini-Uncensored-GGUF/revision/08c8d66f208fc48bb0d801cd5374e38fc691cfd3",
+   "checked_utc": "2026-11-30T03:52:07Z"
+  }
+ ],
+ "_evidence": [
+  {
+   "filename": "Inkling-2-Mini-Uncensored-AD-Q4_K.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/16525559776"
+   }
+  }
+ ]
+}

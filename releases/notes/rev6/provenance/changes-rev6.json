@@ -1,0 +1,70 @@
+[
+ {
+  "entry_id": "qwen3.5-4b_q4_k_m_light_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "6",
+  "category": "light_text",
+  "files": [
+   [
+    "Qwen3.5-4B-Q4_K_M.gguf",
+    3032091584
+   ]
+  ]
+ },
+ {
+  "entry_id": "deepseek-v4-pro-qwen3.5-9b-uncensored-heretic_q4_k_m_light_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "7",
+  "category": "light_text",
+  "files": [
+   [
+    "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q4_K_M.gguf",
+    5780092768
+   ]
+  ]
+ },
+ {
+  "entry_id": "inkling-2-mini-uncensored_ad_q4_k_heavy_text_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "18",
+  "category": "heavy_text",
+  "files": [
+   [
+    "Inkling-2-Mini-Uncensored-AD-Q4_K.gguf",
+    16525559776
+   ]
+  ]
+ },
+ {
+  "entry_id": "vibevoice-asr_q4_k_m_transcription_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "3",
+  "category": "transcription",
+  "files": [
+   [
+    "VibeVoice-ASR-Q4_K_M.gguf",
+    4683072192
+   ],
+   [
+    "mmproj-VibeVoice-ASR-Q8_0.gguf",
+    840093952
+   ]
+  ]
+ },
+ {
+  "entry_id": "higgs-audio-v3-stt_q4_k_m_transcription_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "4",
+  "category": "transcription",
+  "files": [
+   [
+    "higgs-audio-v3-stt-Q4_K_M.gguf",
+    1282435456
+   ],
+   [
+    "mmproj-higgs-audio-v3-stt-Q8_0.gguf",
+    696246528
+   ]
+  ]
+ }
+]

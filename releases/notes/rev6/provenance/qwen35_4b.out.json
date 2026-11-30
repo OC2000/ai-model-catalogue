@@ -1,0 +1,30 @@
+{
+ "required_files_json": [
+  {
+   "slot": "main_model",
+   "repository_url": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF",
+   "revision": "8d43d974efc48399cb58957ad49c8b26bf5a109c",
+   "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+   "size_bytes": 3032091584,
+   "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/Qwen3.5-4B-GGUF/revision/8d43d974efc48399cb58957ad49c8b26bf5a109c",
+   "checked_utc": "2026-11-30T03:52:05Z"
+  }
+ ],
+ "_evidence": [
+  {
+   "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/3032091584"
+   }
+  }
+ ]
+}

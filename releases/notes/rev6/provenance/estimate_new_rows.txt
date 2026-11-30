@@ -1,0 +1,2 @@
+qwen3.5-4b: low(core) 3.123 GiB, high(total) 4.597 GiB, kv 0.250, state 0.049; Linear-attention state assumed f32 (mamba_ssm_dtype / llama.cpp recurrent cache); counted once per sequence.
+deepseek-v4-pro-qwen3.5-9b-uncensored-heretic: low(core) 5.682 GiB, high(total) 7.156 GiB, kv 0.250, state 0.049; Linear-attention state assumed f32 (mamba_ssm_dtype / llama.cpp recurrent cache); counted once per sequence.
