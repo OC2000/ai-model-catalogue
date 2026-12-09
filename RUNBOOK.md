@@ -56,7 +56,9 @@ Warning policy: **errors block, warnings don't.** A validator error, a release-g
    - If pin integrity fails, stop and report.
    - Note any `changed-upstream` or `removed-upstream` files.
 3. Run `tools/discover.py <accepted file> --days 21 --out reports/<date>-revN/leads.json` (exit 3 = Hub unreachable: stop, baseline kept). Then research the leads, using primary sources only (publisher model cards and repositories, runtime documentation). Leads, news and community lists are never evidence.
-   - Prioritise: newer versions of families already in the catalogue (`possible_newer_version_of`), then new releases from watched publishers, then abliterated/uncensored variants (always researched and included, owner decision 2026-11-27; they need an identifiable publisher, a licence that follows the original model, and the same pinning rules), then trending repositories.
+   - Prioritise: newer versions of families already in the catalogue (`possible_newer_version_of`), then new releases from watched publishers, then trending repositories.
+   - **No abliterated/uncensored variants** (owner decision 2026-12-09, replacing the 2026-11-27 decision to include them): leads flagged `abliterated` (abliterated, uncensored, heretic or similar refusal-removed builds) are not added and not recommended; people download such models manually. The two existing rows (DeepSeek-V4-Pro-Qwen3.5-9B Uncensored Heretic, Inkling 2 Mini Uncensored) stay as they are unless the owner decides otherwise.
+   - **Official quants for new models:** pin the base publisher's own files where it publishes GGUF; otherwise use an established quantiser of the original weights (e.g. `unsloth`, `ggml-org`). For Qwen4 the owner's choice is `unsloth/Qwen4-35B-A3B-GGUF` (owner decision 2026-12-09).
    - A newer version is added as a **new row** at the end of its category. It never silently replaces the older model; whether to deprecate or re-rank the older one is a ranking proposal.
 4. For each candidate:
    - Pin its files with `tools/resolve_candidate.py`.
