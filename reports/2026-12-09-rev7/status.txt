@@ -1,0 +1,2 @@
+precheck=0 pins=3 estimates=0
+RESULT: checks INCONCLUSIVE (Hub API errors/rate limits); no changes may be proposed; baseline kept

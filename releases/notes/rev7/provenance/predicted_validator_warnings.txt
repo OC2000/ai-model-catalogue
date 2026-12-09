@@ -1,0 +1,8 @@
+releases/ai-model-catalogue-v6-20261130-rev6.csv {'CAPACITY_UNKNOWN': 13, 'INCOMPLETE_PACKAGE': 5, 'RESEARCH_ONLY': 41, 'SOURCE_GAPS': 9} total 68
+releases/ai-model-catalogue-v6-20261209-rev7.csv {'CAPACITY_UNKNOWN': 19, 'INCOMPLETE_PACKAGE': 5, 'RESEARCH_ONLY': 47, 'SOURCE_GAPS': 14} total 85
+  new row nemotron-3.5-bolt-e4b_q4_k_m_light_text_8k_llamacpp_win_cuda_v2 ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN']
+  new row qwen4-35b-a3b_ud_iq2_xxs_heavy_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row qwen4-35b-a3b_ud_q3_k_xl_heavy_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row qwen4-35b-a3b_ud_iq4_xs_heavy_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row qwen4-35b-a3b_ud_q4_k_xl_heavy_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row qwen4-35b-a3b_ud_q5_k_xl_heavy_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']

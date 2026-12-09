@@ -1,0 +1,30 @@
+{
+ "required_files_json": [
+  {
+   "slot": "main_model",
+   "repository_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+   "revision": "f42033d1f1cbbb6c01610ee05d33644e7a611f49",
+   "filename": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+   "size_bytes": 6180446624,
+   "sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/revision/f42033d1f1cbbb6c01610ee05d33644e7a611f49",
+   "checked_utc": "2026-12-09T09:24:20Z"
+  }
+ ],
+ "_evidence": [
+  {
+   "filename": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "other",
+   "licenseName": "openmdw-1.1",
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/6180446624"
+   }
+  }
+ ]
+}
