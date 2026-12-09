@@ -1,0 +1,95 @@
+[
+ {
+  "entry_id": "nemotron-3.5-bolt-e4b_q4_k_m_light_text_8k_llamacpp_win_cuda_v2",
+  "change": "superseding row",
+  "supersedes": "nemotron-3.5-bolt-e4b_q4_k_m_light_text_8k_llamacpp_win_cuda",
+  "rank": "8",
+  "category": "light_text",
+  "files": [
+   [
+    "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+    6180446624
+   ]
+  ]
+ },
+ {
+  "entry_id": "qwen4-35b-a3b_ud_iq2_xxs_heavy_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "19",
+  "category": "heavy_text",
+  "files": [
+   [
+    "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+    11876524128
+   ],
+   [
+    "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf",
+    11520258240
+   ]
+  ]
+ },
+ {
+  "entry_id": "qwen4-35b-a3b_ud_q3_k_xl_heavy_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "20",
+  "category": "heavy_text",
+  "files": [
+   [
+    "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+    19360743520
+   ],
+   [
+    "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+    11520258240
+   ]
+  ]
+ },
+ {
+  "entry_id": "qwen4-35b-a3b_ud_iq4_xs_heavy_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "21",
+  "category": "heavy_text",
+  "files": [
+   [
+    "UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+    20516282464
+   ],
+   [
+    "UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf",
+    11520258240
+   ]
+  ]
+ },
+ {
+  "entry_id": "qwen4-35b-a3b_ud_q4_k_xl_heavy_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "22",
+  "category": "heavy_text",
+  "files": [
+   [
+    "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+    24719106144
+   ],
+   [
+    "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
+    11520258240
+   ]
+  ]
+ },
+ {
+  "entry_id": "qwen4-35b-a3b_ud_q5_k_xl_heavy_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "rank": "23",
+  "category": "heavy_text",
+  "files": [
+   [
+    "UD-Q5_K_XL/Qwen4-35B-A3B-UD-Q5_K_XL-00001-of-00002.gguf",
+    27838636640
+   ],
+   [
+    "UD-Q5_K_XL/Qwen4-35B-A3B-UD-Q5_K_XL-00002-of-00002.gguf",
+    15360344256
+   ]
+  ]
+ }
+]
