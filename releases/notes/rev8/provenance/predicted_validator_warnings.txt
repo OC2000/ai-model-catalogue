@@ -1,0 +1,2 @@
+releases/ai-model-catalogue-v6-20261209-rev7.csv {'CAPACITY_UNKNOWN': 19, 'INCOMPLETE_PACKAGE': 5, 'RESEARCH_ONLY': 47, 'SOURCE_GAPS': 14} total 85
+releases/ai-model-catalogue-v6-20261209-rev8.csv {'CAPACITY_UNKNOWN': 19, 'INCOMPLETE_PACKAGE': 5, 'RESEARCH_ONLY': 47, 'SOURCE_GAPS': 14} total 85

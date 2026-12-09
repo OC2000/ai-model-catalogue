@@ -18,6 +18,9 @@ For every pinned Hugging Face component (repository_url, revision, filename, siz
                  anything else                             -> "failed:<detail>"
               A redirect alone is never reported as verified.
 Network errors are reported as inconclusive; they never change the catalogue.
+RETIRED   a row with row_status "deprecated" that another row in the same file supersedes (supersedes_entry_id)
+          is still checked and listed, but its problems are reported as "retired" and do not make integrity
+          PROBLEM or INCONCLUSIVE (e.g. a publisher deleted the pinned commit and the row was replaced; owner decision 2026-12-09).
 Exit 0 = every pin ok and every lookup answered; 1 = integrity problem (mismatch/missing);
 3 = inconclusive (API errors or rate limits after bounded retries; nothing may be changed); 2 = usage.
 """
@@ -81,6 +84,8 @@ def main():
     if len(sys.argv) < 2: print(__doc__); sys.exit(2)
     rows = list(csv.DictReader(open(sys.argv[1], newline="", encoding="utf-8")))
     out, integrity_ok, inconclusive = [], True, []
+    superseded = {r["supersedes_entry_id"] for r in rows if r.get("supersedes_entry_id")}
+    retired_ids = {r["entry_id"] for r in rows if r["row_status"] == "deprecated" and r["entry_id"] in superseded}
     for r in rows:
         for i, f in enumerate(json.loads(r["required_files_json"] or "[]")):
             m = re.match(r"https://huggingface.co/([^/]+/[^/]+)/?$", f.get("repository_url") or "")
@@ -94,10 +99,14 @@ def main():
             else:
                 got = files_of(d).get(name)
                 rec["pin"] = "missing" if got is None else ("ok" if got == (size, sha) else f"mismatch:{got}")
-            if rec["pin"] != "ok" and not rec["pin"].startswith("error"): integrity_ok = False
-            if rec["pin"].startswith("error"): inconclusive.append(rec["entry_id"])
+            retired = r["entry_id"] in retired_ids
+            if retired: rec["retired"] = True
+            if rec["pin"] != "ok" and not rec["pin"].startswith("error") and not retired: integrity_ok = False
+            if rec["pin"].startswith("error") and not retired: inconclusive.append(rec["entry_id"])
             h, err = detail(repo)
-            if err: rec["drift"] = f"error:{err}"; inconclusive.append(rec["entry_id"])
+            if err:
+                rec["drift"] = f"error:{err}"
+                if not retired: inconclusive.append(rec["entry_id"])
             else:
                 rec["headRevision"] = h.get("sha")
                 cur = files_of(h).get(name)
@@ -111,12 +120,13 @@ def main():
                "pin": dict(collections.Counter(x["pin"].split(":")[0] for x in out)),
                "drift": dict(collections.Counter(x["drift"].split(":")[0] for x in out)),
                "access": dict(collections.Counter(x["access"]["result"].split(":")[0] for x in out)),
+               "retired": sum(1 for x in out if x.get("retired")),
                "integrity": ("PROBLEM" if not integrity_ok else "INCONCLUSIVE" if inconclusive else "ok")}
     if "--json" in sys.argv: json.dump({"summary": summary, "components": out}, open(sys.argv[sys.argv.index("--json") + 1], "w"), indent=1)
     print(json.dumps(summary, indent=1))
     for x in out:
         if x["pin"] != "ok" or x["drift"] in ("changed-upstream", "removed-upstream") or x["access"]["result"] not in ("verified", "destination-unverified"):
-            print("  ATTENTION", x["entry_id"][:50], x["filename"], x["pin"], x["drift"], x["access"]["result"])
+            print("  RETIRED (not blocking)" if x.get("retired") else "  ATTENTION", x["entry_id"][:50], x["filename"], x["pin"], x["drift"], x["access"]["result"])
     sys.exit(1 if not integrity_ok else 3 if inconclusive else 0)
 
 if __name__ == "__main__":
