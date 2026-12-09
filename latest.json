@@ -1,8 +1,8 @@
 {
   "schemaVersion": 6,
-  "releaseId": "ai-model-catalogue-v6-20261130-rev6",
-  "publishedUtc": "2026-11-30T03:59:43Z",
-  "csvUrl": "https://raw.githubusercontent.com/OC2000/ai-model-catalogue/d246c8f47899325a00467126b58b929888a3caea/releases/ai-model-catalogue-v6-20261130-rev6.csv",
-  "sizeBytes": 140243,
-  "sha256": "726c097ea1d8385eec25aa1c808ab17210230b39f1290abe29a24a094f2b2887"
+  "releaseId": "ai-model-catalogue-v6-20261209-rev7",
+  "publishedUtc": "2026-12-09T09:29:49Z",
+  "csvUrl": "https://raw.githubusercontent.com/OC2000/ai-model-catalogue/915b7998a1810274f0c7f1d0ce4a5b443b9a5144/releases/ai-model-catalogue-v6-20261209-rev7.csv",
+  "sizeBytes": 161735,
+  "sha256": "171846450980f1d42d1c4e44895fdd200e2fbdb2b8103baa021ea33ad7aa5725"
 }

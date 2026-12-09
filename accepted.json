@@ -1,10 +1,10 @@
 {
   "schemaVersion": 6,
-  "releaseId": "ai-model-catalogue-v6-20261130-rev6",
-  "file": "releases/ai-model-catalogue-v6-20261130-rev6.csv",
-  "sizeBytes": 140243,
-  "sha256": "726c097ea1d8385eec25aa1c808ab17210230b39f1290abe29a24a094f2b2887",
-  "acceptance": "publisher checks passed; app validation passed (GitHub check)",
+  "releaseId": "ai-model-catalogue-v6-20261209-rev7",
+  "file": "releases/ai-model-catalogue-v6-20261209-rev7.csv",
+  "sizeBytes": 161735,
+  "sha256": "171846450980f1d42d1c4e44895fdd200e2fbdb2b8103baa021ea33ad7aa5725",
+  "acceptance": "app validation passed (GitHub check); publisher pin check inconclusive only for the superseded rev6 Nemotron row (owner-directed release 2026-12-09)",
   "published": true,
-  "publishedUtc": "2026-11-30T03:59:43Z"
+  "publishedUtc": "2026-12-09T09:29:49Z"
 }
