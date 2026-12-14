@@ -1,0 +1,2 @@
+flint-v1.1 Q4_K_M: weights 21.782 GiB, low(core) 22.035 GiB, high(total) 23.321 GiB, kv 0.253, state 0.000; no notes
+ternary-bonsai-2.5-27b Q2_0: weights 7.146 GiB, low(core) 7.792 GiB, high(total) 9.266 GiB, kv 0.500, state 0.146; Linear-attention state assumed f32 (mamba_ssm_dtype / llama.cpp recurrent cache); counted once per sequence.

@@ -1,0 +1,26 @@
+[
+ {
+  "slot": "denoiser",
+  "repo": "leejet/Ideogram-4.6-dev-GGUF",
+  "filename": "ideogram_4.6-Q4_K_M.gguf",
+  "shard_index": 1,
+  "shard_count": 1,
+  "revision": null
+ },
+ {
+  "slot": "text_encoder",
+  "repo": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
+  "filename": "Qwen3-VL-8B-Instruct-Q4_K_M.gguf",
+  "shard_index": 1,
+  "shard_count": 1,
+  "revision": null
+ },
+ {
+  "slot": "vae",
+  "repo": "Comfy-Org/Flux-2-Klein-9B",
+  "filename": "split_files/vae/flux2-vae.safetensors",
+  "shard_index": 1,
+  "shard_count": 1,
+  "revision": "1138ce884c8e977cdacacbe779784fec4426bb3f"
+ }
+]

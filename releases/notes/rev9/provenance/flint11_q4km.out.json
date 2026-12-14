@@ -1,0 +1,30 @@
+{
+ "required_files_json": [
+  {
+   "slot": "main_model",
+   "repository_url": "https://huggingface.co/ggml-org/Flint-v1.1-GGUF",
+   "revision": "1b02bc87634fcb7d93250afdd9f4303f7aa118c8",
+   "filename": "Flint-v1.1-Q4_K_M.gguf",
+   "size_bytes": 23387911136,
+   "sha256": "fc382a81e3be5b848eb2d38e90037ee334ec3f7ffcaaffef2988f858ca09c637",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/Flint-v1.1-GGUF/revision/1b02bc87634fcb7d93250afdd9f4303f7aa118c8",
+   "checked_utc": "2026-12-14T03:51:28Z"
+  }
+ ],
+ "_evidence": [
+  {
+   "filename": "Flint-v1.1-Q4_K_M.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/23387911136"
+   }
+  }
+ ]
+}

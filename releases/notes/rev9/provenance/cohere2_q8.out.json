@@ -1,0 +1,54 @@
+{
+ "required_files_json": [
+  {
+   "slot": "main_model",
+   "repository_url": "https://huggingface.co/ggml-org/cohere-transcribe-2.0-GGUF",
+   "revision": "85835b317ef5a84e574b0fc0bce3e9bb11880f84",
+   "filename": "cohere-transcribe-2.0-Q8_0.gguf",
+   "size_bytes": 160928096,
+   "sha256": "b23eb2c2005438a5650886205076d1028e90c2a79c3cdd7f8ccb398ec9b5b477",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/cohere-transcribe-2.0-GGUF/revision/85835b317ef5a84e574b0fc0bce3e9bb11880f84",
+   "checked_utc": "2026-12-14T03:51:29Z"
+  },
+  {
+   "slot": "mmproj",
+   "repository_url": "https://huggingface.co/ggml-org/cohere-transcribe-2.0-GGUF",
+   "revision": "85835b317ef5a84e574b0fc0bce3e9bb11880f84",
+   "filename": "mmproj-cohere-transcribe-2.0-Q8_0.gguf",
+   "size_bytes": 2105130240,
+   "sha256": "26e7375fee38355261599fce1c478c05e1ef2e90008760121f7dfcf0a49848f0",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/cohere-transcribe-2.0-GGUF/revision/85835b317ef5a84e574b0fc0bce3e9bb11880f84",
+   "checked_utc": "2026-12-14T03:51:30Z"
+  }
+ ],
+ "_evidence": [
+  {
+   "filename": "cohere-transcribe-2.0-Q8_0.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/160928096"
+   }
+  },
+  {
+   "filename": "mmproj-cohere-transcribe-2.0-Q8_0.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/2105130240"
+   }
+  }
+ ]
+}

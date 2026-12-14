@@ -1,0 +1,30 @@
+{
+ "required_files_json": [
+  {
+   "slot": "main_model",
+   "repository_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+   "filename": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+   "size_bytes": 7673194848,
+   "sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/revision/28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+   "checked_utc": "2026-12-14T03:51:28Z"
+  }
+ ],
+ "_evidence": [
+  {
+   "filename": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/7673194848"
+   }
+  }
+ ]
+}

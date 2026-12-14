@@ -1,0 +1,18 @@
+[
+ {
+  "slot": "main_model",
+  "repo": "ggml-org/cohere-transcribe-2.0-nano-GGUF",
+  "filename": "cohere-transcribe-2.0-nano-Q8_0.gguf",
+  "shard_index": 1,
+  "shard_count": 1,
+  "revision": null
+ },
+ {
+  "slot": "mmproj",
+  "repo": "ggml-org/cohere-transcribe-2.0-nano-GGUF",
+  "filename": "mmproj-cohere-transcribe-2.0-nano-Q8_0.gguf",
+  "shard_index": 1,
+  "shard_count": 1,
+  "revision": null
+ }
+]
