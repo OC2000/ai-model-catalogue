@@ -1,10 +1,10 @@
 {
   "schemaVersion": 6,
-  "releaseId": "ai-model-catalogue-v6-20261209-rev8",
-  "file": "releases/ai-model-catalogue-v6-20261209-rev8.csv",
-  "sizeBytes": 161797,
-  "sha256": "2cbf2602e34f18685c5d36c09d50aa4ff0163b57a63ddb7d87a0dac1f6fc497e",
+  "releaseId": "ai-model-catalogue-v6-20261214-rev9",
+  "file": "releases/ai-model-catalogue-v6-20261214-rev9.csv",
+  "sizeBytes": 185815,
+  "sha256": "238e133033b9fdb52c84d8fcb2ed784077d378f293e7e7acfd4812408432badb",
   "acceptance": "publisher checks passed; app validation passed (GitHub check)",
   "published": true,
-  "publishedUtc": "2026-12-09T09:48:59Z"
+  "publishedUtc": "2026-12-14T03:57:32Z"
 }
