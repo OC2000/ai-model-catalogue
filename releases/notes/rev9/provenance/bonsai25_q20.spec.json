@@ -1,0 +1,10 @@
+[
+ {
+  "slot": "main_model",
+  "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "filename": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+  "shard_index": 1,
+  "shard_count": 1,
+  "revision": null
+ }
+]

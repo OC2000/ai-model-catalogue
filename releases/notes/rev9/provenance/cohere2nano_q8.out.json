@@ -1,0 +1,54 @@
+{
+ "required_files_json": [
+  {
+   "slot": "main_model",
+   "repository_url": "https://huggingface.co/ggml-org/cohere-transcribe-2.0-nano-GGUF",
+   "revision": "5f9f904d20e6f5184dbf8458400d4782dc272b58",
+   "filename": "cohere-transcribe-2.0-nano-Q8_0.gguf",
+   "size_bytes": 89563136,
+   "sha256": "27564359d217fecf66bbc587108004176dadd4d0bfd7b7bde99013da72caba03",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/cohere-transcribe-2.0-nano-GGUF/revision/5f9f904d20e6f5184dbf8458400d4782dc272b58",
+   "checked_utc": "2026-12-14T03:51:31Z"
+  },
+  {
+   "slot": "mmproj",
+   "repository_url": "https://huggingface.co/ggml-org/cohere-transcribe-2.0-nano-GGUF",
+   "revision": "5f9f904d20e6f5184dbf8458400d4782dc272b58",
+   "filename": "mmproj-cohere-transcribe-2.0-nano-Q8_0.gguf",
+   "size_bytes": 383457888,
+   "sha256": "d62d82cb2613505342c83d78e0fee9d4b63aaad858f7c6d71a899e1e1f94c569",
+   "shard_index": 1,
+   "shard_count": 1,
+   "source_url": "https://huggingface.co/api/models/ggml-org/cohere-transcribe-2.0-nano-GGUF/revision/5f9f904d20e6f5184dbf8458400d4782dc272b58",
+   "checked_utc": "2026-12-14T03:51:32Z"
+  }
+ ],
+ "_evidence": [
+  {
+   "filename": "cohere-transcribe-2.0-nano-Q8_0.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/89563136"
+   }
+  },
+  {
+   "filename": "mmproj-cohere-transcribe-2.0-nano-Q8_0.gguf",
+   "crossCheck": "detail == tree",
+   "gated": false,
+   "license": "apache-2.0",
+   "licenseName": null,
+   "access": {
+    "result": "verified",
+    "destinationHost": "us.aws.cdn.hf.co",
+    "contentRange": "bytes 0-0/383457888"
+   }
+  }
+ ]
+}

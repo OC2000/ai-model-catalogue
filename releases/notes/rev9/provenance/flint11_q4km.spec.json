@@ -1,0 +1,10 @@
+[
+ {
+  "slot": "main_model",
+  "repo": "ggml-org/Flint-v1.1-GGUF",
+  "filename": "Flint-v1.1-Q4_K_M.gguf",
+  "shard_index": 1,
+  "shard_count": 1,
+  "revision": null
+ }
+]

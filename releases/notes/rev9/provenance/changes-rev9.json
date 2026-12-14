@@ -1,0 +1,109 @@
+[
+ {
+  "entry_id": "nanbeige4.3-3b_q4_k_m_light_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "category": "light_text",
+  "rank": "9",
+  "files": [
+   [
+    "Nanbeige4.3-3B-Q4_K_M.gguf",
+    2793675360
+   ]
+  ],
+  "totalBytes": 2793675360
+ },
+ {
+  "entry_id": "nanbeige4.3-3b_q6_k_light_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "category": "light_text",
+  "rank": "10",
+  "files": [
+   [
+    "Nanbeige4.3-3B-Q6_K.gguf",
+    3722832480
+   ]
+  ],
+  "totalBytes": 3722832480
+ },
+ {
+  "entry_id": "flint-v1.1_q4_k_m_heavy_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "category": "heavy_text",
+  "rank": "24",
+  "files": [
+   [
+    "Flint-v1.1-Q4_K_M.gguf",
+    23387911136
+   ]
+  ],
+  "totalBytes": 23387911136
+ },
+ {
+  "entry_id": "ternary-bonsai-2.5-27b_q2_0_heavy_text_8k_llamacpp_win_cuda",
+  "change": "new research row",
+  "category": "heavy_text",
+  "rank": "25",
+  "files": [
+   [
+    "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+    7673194848
+   ]
+  ],
+  "totalBytes": 7673194848
+ },
+ {
+  "entry_id": "cohere-transcribe-2.0_q8_0_transcription_llamacpp_win_cuda",
+  "change": "new research row",
+  "category": "transcription",
+  "rank": "5",
+  "files": [
+   [
+    "cohere-transcribe-2.0-Q8_0.gguf",
+    160928096
+   ],
+   [
+    "mmproj-cohere-transcribe-2.0-Q8_0.gguf",
+    2105130240
+   ]
+  ],
+  "totalBytes": 2266058336
+ },
+ {
+  "entry_id": "cohere-transcribe-2.0-nano_q8_0_transcription_llamacpp_win_cuda",
+  "change": "new research row",
+  "category": "transcription",
+  "rank": "6",
+  "files": [
+   [
+    "cohere-transcribe-2.0-nano-Q8_0.gguf",
+    89563136
+   ],
+   [
+    "mmproj-cohere-transcribe-2.0-nano-Q8_0.gguf",
+    383457888
+   ]
+  ],
+  "totalBytes": 473021024
+ },
+ {
+  "entry_id": "ideogram-4.6-dev_q4_k_m_heavy_image_generation_sdcpp_win_cuda",
+  "change": "new research row",
+  "category": "heavy_image_generation",
+  "rank": "8",
+  "files": [
+   [
+    "ideogram_4.6-Q4_K_M.gguf",
+    5808999520
+   ],
+   [
+    "Qwen3-VL-8B-Instruct-Q4_K_M.gguf",
+    5027785568
+   ],
+   [
+    "split_files/vae/flux2-vae.safetensors",
+    336211292
+   ]
+  ],
+  "totalBytes": 11172996380
+ }
+]

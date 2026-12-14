@@ -1,0 +1,9 @@
+releases/ai-model-catalogue-v6-20261209-rev8.csv {'CAPACITY_UNKNOWN': 19, 'INCOMPLETE_PACKAGE': 5, 'RESEARCH_ONLY': 47, 'SOURCE_GAPS': 14} total 85
+releases/ai-model-catalogue-v6-20261214-rev9.csv {'CAPACITY_UNKNOWN': 26, 'INCOMPLETE_PACKAGE': 5, 'RESEARCH_ONLY': 54, 'SOURCE_GAPS': 19} total 104
+  new row ideogram-4.6-dev_q4_k_m_heavy_image_generation_sdcpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row nanbeige4.3-3b_q4_k_m_light_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row nanbeige4.3-3b_q6_k_light_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row flint-v1.1_q4_k_m_heavy_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN']
+  new row ternary-bonsai-2.5-27b_q2_0_heavy_text_8k_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN']
+  new row cohere-transcribe-2.0_q8_0_transcription_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']
+  new row cohere-transcribe-2.0-nano_q8_0_transcription_llamacpp_win_cuda ['RESEARCH_ONLY', 'CAPACITY_UNKNOWN', 'SOURCE_GAPS']

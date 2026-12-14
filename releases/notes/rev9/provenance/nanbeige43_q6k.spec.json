@@ -1,0 +1,10 @@
+[
+ {
+  "slot": "main_model",
+  "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+  "filename": "Nanbeige4.3-3B-Q6_K.gguf",
+  "shard_index": 1,
+  "shard_count": 1,
+  "revision": null
+ }
+]
