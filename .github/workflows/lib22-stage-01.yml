@@ -1,0 +1,39 @@
+name: Catalogue stage baseline review
+on:
+  workflow_dispatch:
+    inputs:
+      approved_commit:
+        description: Reviewed merge SHA on main
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: catalogue-stage
+  cancel-in-progress: false
+jobs:
+  review:
+    if: github.repository == 'OC2000/ai-model-catalogue' && github.ref == 'refs/heads/main' && github.ref_protected && github.sha == inputs.approved_commit && github.run_attempt == 1
+    environment: catalogue-stage
+    runs-on: [self-hosted, catalogue-stage-review]
+    timeout-minutes: 3
+    steps:
+      - name: Verify sealed data only
+        shell: bash
+        env:
+          READ_TOKEN: ${{ github.token }}
+          ALLOWED_ACTOR: ${{ vars.CATALOGUE_STAGE_REVIEWER }}
+          WORKFLOW_REF: ${{ github.workflow_ref }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_ACTOR" == "$ALLOWED_ACTOR" && "$GITHUB_TRIGGERING_ACTOR" == "$ALLOWED_ACTOR" ]]
+          [[ "$WORKFLOW_REF" == 'OC2000/ai-model-catalogue/.github/workflows/lib22-stage-01.yml@refs/heads/main' ]]
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]]
+          dir=$(mktemp -d)
+          cd "$dir"
+          for file in inventory.json release.json; do
+            curl --disable --fail --silent --show-error --proto '=https' --max-time 15 --max-filesize 8192 -H "Authorization: Bearer $READ_TOKEN" -H "Accept: application/vnd.github.raw+json" "https://api.github.com/repos/OC2000/ai-model-catalogue/contents/lib22/stage-01/$file?ref=$GITHUB_SHA" -o "$file"
+          done
+          echo 'a63a18d1a52bb3b60b8a2a88178d6aac36d883bfbd356412056f31cb6fa92905  release.json' | sha256sum --check
+          echo 'b048c17c2ac44eab79bc1ca8df63e5114adf89feb579f669ddae7238cd18ed1a  inventory.json' | sha256sum --check
+          echo "Stage review only for $GITHUB_SHA. Independent approval required."
