@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "channel": "stage",
+  "origin": "https://ichor-catalogue-stage.owensatom.workers.dev",
+  "policy": 2,
+  "sequence": 1,
+  "kind": "baseline",
+  "authority": "ebacc300f1008e8ff29eac27a92b60374b751418b6c83d31a5506798e51f861c",
+  "candidate": "ebacc300f1008e8ff29eac27a92b60374b751418b6c83d31a5506798e51f861c",
+  "inventorySha256": "b048c17c2ac44eab79bc1ca8df63e5114adf89feb579f669ddae7238cd18ed1a"
+}
