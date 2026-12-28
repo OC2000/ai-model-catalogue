@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "baseCommit": "9beb46d95acc1cb13eb14481a616f5477b5b4b76",
+  "coreRoot": "ebacc300f1008e8ff29eac27a92b60374b751418b6c83d31a5506798e51f861c",
+  "changesPayload": "0a8c362d4b3d05e6714f2ce7d3cb65594417ba01d0d6ae305d76503656edb670",
+  "inventory": [
+    {
+      "path": "ebacc300f1008e8ff29eac27a92b60374b751418b6c83d31a5506798e51f861c.manifest",
+      "bytes": 1572,
+      "sha256": "ebacc300f1008e8ff29eac27a92b60374b751418b6c83d31a5506798e51f861c"
+    },
+    {
+      "path": "a902a1e539562bad7d218db6683d0ed707fe8112f5f97a4b14c0159a84565b74.gz",
+      "bytes": 134664,
+      "sha256": "a902a1e539562bad7d218db6683d0ed707fe8112f5f97a4b14c0159a84565b74"
+    },
+    {
+      "path": "81caf93faa601c0725d74b34f2ac0ff3e0d1c22e1182bf298704bee3bc85fcae.gz",
+      "bytes": 82767,
+      "sha256": "81caf93faa601c0725d74b34f2ac0ff3e0d1c22e1182bf298704bee3bc85fcae"
+    },
+    {
+      "path": "0324b8248c49374c3120ae8c956f373b0c8db5c9291c54490c91581570345a8a.gz",
+      "bytes": 59728,
+      "sha256": "0324b8248c49374c3120ae8c956f373b0c8db5c9291c54490c91581570345a8a"
+    },
+    {
+      "path": "154cb8b69704bc33ccb5089f238fda351dc36fbdc6af7378524920e36b075ed4.gz",
+      "bytes": 36484,
+      "sha256": "154cb8b69704bc33ccb5089f238fda351dc36fbdc6af7378524920e36b075ed4"
+    },
+    {
+      "path": "0eda4ca844fdc3f1a54e3ccea14ad322f7d1914587b55b71bd77e403e51eb938.gz",
+      "bytes": 62208,
+      "sha256": "0eda4ca844fdc3f1a54e3ccea14ad322f7d1914587b55b71bd77e403e51eb938"
+    },
+    {
+      "path": "83fc0cb16f2f05423b304da4800aed87448ae37d1c3fa9d3fafc38795a8f779c.gz",
+      "bytes": 1104,
+      "sha256": "83fc0cb16f2f05423b304da4800aed87448ae37d1c3fa9d3fafc38795a8f779c"
+    },
+    {
+      "path": "7ef172df2b62cdb759b91cf7dcabc75017f7f6023f474a9e27ed2152fe434271.gz",
+      "bytes": 191,
+      "sha256": "7ef172df2b62cdb759b91cf7dcabc75017f7f6023f474a9e27ed2152fe434271"
+    },
+    {
+      "path": "changes/0a8c362d4b3d05e6714f2ce7d3cb65594417ba01d0d6ae305d76503656edb670.json",
+      "bytes": 542,
+      "sha256": "0a8c362d4b3d05e6714f2ce7d3cb65594417ba01d0d6ae305d76503656edb670"
+    }
+  ]
+}
